@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">Voz Totonaca</string>
+    <string name="variant_label">Amixtlán, Puebla</string>
+    <string name="honesty_pill">Aproximación por IA · Requiere internet</string>
+    <string name="tab_record">Grabar</string>
+    <string name="tab_history">Historial</string>
+    <string name="tab_about">Acerca de</string>
+
+    <string name="cd_hero_banner">Ilustración de la Sierra Norte de Puebla al amanecer con motivos textiles totonacos</string>
+    <string name="cd_empty_history">Ilustración de vasija de barro con ondas de sonido y flores de vainilla</string>
+    <string name="cd_start_recording">Iniciar grabación de audio en totonaco</string>
+    <string name="cd_stop_recording">Detener grabación y traducir al español</string>
+    <string name="cd_cancel_recording">Cancelar grabación actual</string>
+    <string name="cd_play_audio">Reproducir audio grabado</string>
+    <string name="cd_pause_audio">Pausar reproducción</string>
+    <string name="cd_copy_text">Copiar texto</string>
+    <string name="cd_share_translation">Compartir traducción</string>
+    <string name="cd_delete_recording">Eliminar grabación</string>
+    <string name="cd_retry">Reintentar traducción</string>
+    <string name="cd_warning_icon">Aviso sobre precisión lingüística</string>
+    <string name="cd_mic_permission">Permiso de micrófono necesario</string>
+
+    <string name="permission_title">Permiso de micrófono</string>
+    <string name="permission_body">Para grabar tu voz en totonaco y enviarla a traducir al español, la app necesita acceso al micrófono. El audio solo se graba cuando presionas el botón.</string>
+    <string name="permission_grant_button">Permitir micrófono</string>
+    <string name="permission_open_settings">Abrir ajustes de la app</string>
+    <string name="permission_denied_note">No se concedió el permiso de micrófono. Sin él no es posible grabar audio.</string>
+
+    <string name="action_start_record">Iniciar grabación</string>
+    <string name="action_stop_translate">Detener y traducir</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_record_new">Nueva grabación</string>
+    <string name="action_retry_translation">Reintentar traducción</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_play">Escuchar audio</string>
+    <string name="action_pause">Pausar audio</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_close">Cerrar</string>
+
+    <string name="status_ready">Listo para grabar</string>
+    <string name="status_ready_hint">Habla claro y cerca del micrófono en totonaco (variante de Amixtlán). Máximo 2 minutos.</string>
+    <string name="status_recording">Grabando audio…</string>
+    <string name="status_recording_hint">Presiona detener cuando termines de hablar para iniciar la transcripción y traducción.</string>
+    <string name="status_analyzing">Analizando audio en la nube…</string>
+    <string name="status_analyzing_hint">Buscando aproximación fonética en totonaco de Amixtlán y traducción al español.</string>
+    <string name="status_copied">Texto copiado al portapapeles</string>
+    <string name="status_auto_stopped">Se alcanzó el límite de 2 minutos. Procesando audio…</string>
+
+    <string name="label_totonac_transcription">Transcripción aproximada (Totonaco)</string>
+    <string name="label_spanish_translation">Traducción al español</string>
+    <string name="label_linguistic_notes">Notas lingüísticas y advertencias</string>
+    <string name="label_confidence_prefix">Confianza estimada: %1$s</string>
+    <string name="label_no_transcription">No se pudo determinar una transcripción confiable.</string>
+    <string name="label_disclaimer_footer">Resultado generado por un modelo de IA general. Puede confundir sonidos o mezclar variantes del totonaco; verifica con un hablante nativo de Amixtlán.</string>
+    <string name="label_share_chooser">Compartir traducción</string>
+
+    <string name="error_title">No se pudo completar el análisis</string>
+    <string name="error_audio_too_short">La grabación es muy corta. Intenta grabar al menos un segundo de voz.</string>
+    <string name="error_no_internet">Sin conexión a internet. Conéctate a Wi-Fi o datos móviles para traducir el audio.</string>
+    <string name="error_timeout">El servidor tardó demasiado en responder. Reintenta con el mismo audio grabado.</string>
+    <string name="error_empty_response">El modelo no devolvió texto. Reintenta con una grabación más clara.</string>
+
+    <string name="history_title">Grabaciones guardadas</string>
+    <string name="history_subtitle">Guardadas únicamente en este dispositivo</string>
+    <string name="history_empty_title">Aún no hay grabaciones</string>
+    <string name="history_empty_body">Cuando grabes y traduzcas audio en totonaco desde la pestaña Grabar, aparecerá aquí para que puedas volver a escucharlo o compartirlo.</string>
+    <string name="history_delete_title">¿Eliminar esta grabación?</string>
+    <string name="history_delete_body">Se borrarán el audio local, la transcripción y la traducción de este registro.</string>
+
+    <string name="about_title">Transparencia y alcance</string>
+    <string name="about_subtitle">Lo que esta app puede y no puede hacer con honestidad</string>
+
+    <string name="about_q1_title">¿Realmente entiende el totonaco de Amixtlán?</string>
+    <string name="about_q1_body">No de forma exacta ni garantizada. Esta app usa un modelo multimodal general de IA (Gemini), no un reconocedor ni traductor entrenado exclusivamente para el tutunakú de Amixtlán, Puebla. Por ello, tanto la transcripción como la traducción al español son aproximaciones que pueden contener errores, confundir consonantes glotalizadas o laterales (lh), o mezclar palabras de otras variantes serranas o de Papantla. Úsala como apoyo y valida siempre con hablantes nativos.</string>
+
+    <string name="about_q2_title">¿Necesita internet y clave de API?</string>
+    <string name="about_q2_body">Sí necesita conexión a internet en todo momento para procesar el audio grabado en la nube. No necesitas escribir una clave de API manualmente: la conexión usa Firebase AI Logic con verificación de integridad (App Check). Si descargas el código fuente y lo compilas por tu cuenta fuera de esta plataforma, necesitarás vincular tu propio proyecto de Firebase (google-services.json).</string>
+
+    <string name="about_q3_title">¿Cómo se maneja tu audio y privacidad?</string>
+    <string name="about_q3_body">Solo se solicita el permiso de micrófono (RECORD_AUDIO). El audio se graba localmente en formato .m4a (AAC) únicamente mientras la grabación está activa y se envía cifrado al servidor cuando detienes la grabación. Tu historial se guarda solo en el almacenamiento privado de la app y puedes eliminarlo en cualquier momento.</string>
+
+    <string name="about_q4_title">¿APK instalable o proyecto descargable?</string>
+    <string name="about_q4_body">Desde AI Studio puedes probar la app en el emulador en vivo, exportar el proyecto Android completo (código fuente Kotlin/Jetpack Compose y archivos Gradle) en ZIP o sincronizarlo con GitHub, y generar el archivo APK o AAB desde el menú de configuración o compilándolo en Android Studio.</string>
+</resources>
